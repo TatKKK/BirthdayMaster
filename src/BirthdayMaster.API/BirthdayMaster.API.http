@@ -1,0 +1,6 @@
+@BirthdayMaster.API_HostAddress = http://localhost:5172
+
+GET {{BirthdayMaster.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
